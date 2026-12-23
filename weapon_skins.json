@@ -69,6 +69,14 @@
         "weapon_011_s_1"
       ]
     },
+    "weapon_012": {
+      "CurrentSkinIndex": 1,
+      "Level": 0,
+      "Name": "weapon_012",
+      "UnlockedSkins": [
+        "weapon_012_s_1"
+      ]
+    },
     "weapon_015": {
       "CurrentSkinIndex": 1,
       "Level": 1,
@@ -246,6 +254,14 @@
         "weapon_072_s_1"
       ]
     },
+    "weapon_075": {
+      "CurrentSkinIndex": 1,
+      "Level": 0,
+      "Name": "weapon_075",
+      "UnlockedSkins": [
+        "weapon_075_s_1"
+      ]
+    },
     "weapon_076": {
       "CurrentSkinIndex": 1,
       "Level": 1,
@@ -358,6 +374,14 @@
         "weapon_100_s_1"
       ]
     },
+    "weapon_103": {
+      "CurrentSkinIndex": 1,
+      "Level": 0,
+      "Name": "weapon_103",
+      "UnlockedSkins": [
+        "weapon_103_s_1"
+      ]
+    },
     "weapon_104": {
       "CurrentSkinIndex": 1,
       "Level": 0,
@@ -412,6 +436,14 @@
       "Name": "weapon_115",
       "UnlockedSkins": [
         "weapon_115_s_1"
+      ]
+    },
+    "weapon_116": {
+      "CurrentSkinIndex": 1,
+      "Level": 1,
+      "Name": "weapon_116",
+      "UnlockedSkins": [
+        "weapon_116_s_1"
       ]
     },
     "weapon_120": {
@@ -680,6 +712,14 @@
         "weapon_175_s_1"
       ]
     },
+    "weapon_176": {
+      "CurrentSkinIndex": 1,
+      "Level": 1,
+      "Name": "weapon_176",
+      "UnlockedSkins": [
+        "weapon_176_s_1"
+      ]
+    },
     "weapon_177": {
       "CurrentSkinIndex": 1,
       "Level": 0,
@@ -710,6 +750,14 @@
       "Name": "weapon_181",
       "UnlockedSkins": [
         "weapon_181_s_1"
+      ]
+    },
+    "weapon_182": {
+      "CurrentSkinIndex": 1,
+      "Level": 0,
+      "Name": "weapon_182",
+      "UnlockedSkins": [
+        "weapon_182_s_1"
       ]
     },
     "weapon_183": {
@@ -758,6 +806,14 @@
       "Name": "weapon_197",
       "UnlockedSkins": [
         "weapon_197_s_1"
+      ]
+    },
+    "weapon_198": {
+      "CurrentSkinIndex": 1,
+      "Level": 0,
+      "Name": "weapon_198",
+      "UnlockedSkins": [
+        "weapon_198_s_1"
       ]
     },
     "weapon_200": {
@@ -944,7 +1000,8 @@
       "Level": 1,
       "Name": "weapon_270",
       "UnlockedSkins": [
-        "weapon_270_s_1"
+        "weapon_270_s_1",
+        "weapon_270_s_2"
       ]
     },
     "weapon_274": {
@@ -1001,6 +1058,14 @@
       "Name": "weapon_299",
       "UnlockedSkins": [
         "weapon_299_s_1"
+      ]
+    },
+    "weapon_300": {
+      "CurrentSkinIndex": 1,
+      "Level": 1,
+      "Name": "weapon_300",
+      "UnlockedSkins": [
+        "weapon_300_s_1"
       ]
     },
     "weapon_302": {

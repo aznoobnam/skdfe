@@ -34,6 +34,7 @@
       "blueprint_evolution_weapon_108",
       "blueprint_evolution_weapon_111",
       "blueprint_evolution_weapon_115",
+      "blueprint_evolution_weapon_116",
       "blueprint_evolution_weapon_120",
       "blueprint_evolution_weapon_121",
       "blueprint_evolution_weapon_122",
@@ -57,6 +58,7 @@
       "blueprint_evolution_weapon_169",
       "blueprint_evolution_weapon_170",
       "blueprint_evolution_weapon_175",
+      "blueprint_evolution_weapon_176",
       "blueprint_evolution_weapon_181",
       "blueprint_evolution_weapon_183",
       "blueprint_evolution_weapon_192",
@@ -85,6 +87,7 @@
       "blueprint_evolution_weapon_278",
       "blueprint_evolution_weapon_298",
       "blueprint_evolution_weapon_299",
+      "blueprint_evolution_weapon_300",
       "blueprint_evolution_weapon_302",
       "blueprint_evolution_weapon_306",
       "blueprint_evolution_weapon_307",
@@ -287,13 +290,15 @@
   "customization": {
     "kill_effect": [
       "customization_kill_effect_1",
+      "customization_kill_effect_10",
       "customization_kill_effect_2",
       "customization_kill_effect_3",
       "customization_kill_effect_4",
       "customization_kill_effect_5",
       "customization_kill_effect_6",
       "customization_kill_effect_7",
-      "customization_kill_effect_8"
+      "customization_kill_effect_8",
+      "customization_kill_effect_9"
     ]
   },
   "material": {
@@ -324,6 +329,7 @@
       "material_activity_coin_school_1",
       "material_activity_coin_talent",
       "material_activity_coin_talent2",
+      "material_activity_coin_talent3",
       "material_activity_coin_zongzi",
       "material_activity_coin_zongzi2026"
     ],
@@ -447,6 +453,7 @@
       "material_skin_fragment_shop"
     ],
     "tape": [
+      "material_tape_aigirl_10",
       "material_tape_airbender_16",
       "material_tape_alien",
       "material_tape_assassin_27",
@@ -457,6 +464,7 @@
       "material_tape_boss2",
       "material_tape_boss3",
       "material_tape_boss4",
+      "material_tape_boss_root_node",
       "material_tape_boss_void",
       "material_tape_boss_void_origin",
       "material_tape_castle",
@@ -484,6 +492,8 @@
       "material_tape_island",
       "material_tape_joker_7",
       "material_tape_level_2g",
+      "material_tape_level_3d_cyber",
+      "material_tape_level_3d_reality",
       "material_tape_level_4g",
       "material_tape_mecha",
       "material_tape_monster",
@@ -544,6 +554,7 @@
       "material_weapon_fragment_weapon_108",
       "material_weapon_fragment_weapon_111",
       "material_weapon_fragment_weapon_115",
+      "material_weapon_fragment_weapon_116",
       "material_weapon_fragment_weapon_120",
       "material_weapon_fragment_weapon_121",
       "material_weapon_fragment_weapon_122",
@@ -567,6 +578,7 @@
       "material_weapon_fragment_weapon_169",
       "material_weapon_fragment_weapon_170",
       "material_weapon_fragment_weapon_175",
+      "material_weapon_fragment_weapon_176",
       "material_weapon_fragment_weapon_181",
       "material_weapon_fragment_weapon_183",
       "material_weapon_fragment_weapon_192",
@@ -595,6 +607,7 @@
       "material_weapon_fragment_weapon_278",
       "material_weapon_fragment_weapon_298",
       "material_weapon_fragment_weapon_299",
+      "material_weapon_fragment_weapon_300",
       "material_weapon_fragment_weapon_302",
       "material_weapon_fragment_weapon_306",
       "material_weapon_fragment_weapon_307",

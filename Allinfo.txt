@@ -3028,6 +3028,27 @@ weapon_417
     Rarity    : 5
     Type      : Staff
 
+weapon_418
+    Name      : Abyssal Anchor
+    Forgeable : True
+    Is melee  : True
+    Rarity    : 5
+    Type      : Sword
+
+weapon_419
+    Name      : Specimen Zero
+    Forgeable : True
+    Is melee  : True
+    Rarity    : 5
+    Type      : Sword
+
+weapon_420
+    Name      : Singularity Branch
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 5
+    Type      : Gun
+
 weapon_900
     Name      : Candied Hawberries
     Forgeable : True
@@ -3268,6 +3289,13 @@ weapon_init_aigirlxx5
 
 weapon_init_aigirlxx6
     Name      : Machina
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Strange
+
+weapon_init_aigirlxx7
+    Name      : Starbell Wishes
     Forgeable : False
     Is melee  : False
     Rarity    : 1
@@ -3597,6 +3625,13 @@ weapon_init_assassinxx12
 
 weapon_init_assassinxx13
     Name      : Peaceforger
+    Forgeable : False
+    Is melee  : True
+    Rarity    : 1
+    Type      : Sword
+
+weapon_init_assassinxx14
+    Name      : Seabone
     Forgeable : False
     Is melee  : True
     Rarity    : 1
@@ -4288,6 +4323,13 @@ weapon_init_engineerxx13
     Rarity    : 1
     Type      : Gun
 
+weapon_init_engineerxx14
+    Name      : Kitty Pop
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Gun
+
 weapon_init_engineerxx2
     Name      : Tyrant's Halberd
     Forgeable : False
@@ -4381,6 +4423,13 @@ weapon_init_envoyxx3
 
 weapon_init_envoyxx4
     Name      : Sensory Strainer
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Staff
+
+weapon_init_envoyxx5
+    Name      : Silken Crown
     Forgeable : False
     Is melee  : False
     Rarity    : 1
@@ -5072,6 +5121,13 @@ weapon_init_officerxx12
     Rarity    : 1
     Type      : Pistol
 
+weapon_init_officerxx13
+    Name      : Flash Order
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Pistol
+
 weapon_init_officerxx2
     Name      : Path of the Dead
     Forgeable : False
@@ -5172,6 +5228,13 @@ weapon_init_paladinxx12
 
 weapon_init_paladinxx13
     Name      : Dawnbringer
+    Forgeable : False
+    Is melee  : True
+    Rarity    : 1
+    Type      : Axe
+
+weapon_init_paladinxx14
+    Name      : Last Line
     Forgeable : False
     Is melee  : True
     Rarity    : 1
@@ -5639,6 +5702,13 @@ weapon_init_shooterxx5
     Rarity    : 1
     Type      : Rifle
 
+weapon_init_shooterxx6
+    Name      : Zero-Hour Salute
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Rifle
+
 weapon_init_specialforces
     Name      : S.O. Firearm
     Forgeable : True
@@ -5942,6 +6012,13 @@ weapon_init_trapmasterxx6
 
 weapon_init_trapmasterxx7
     Name      : Trap Master
+    Forgeable : False
+    Is melee  : False
+    Rarity    : 1
+    Type      : Gun
+
+weapon_init_trapmasterxx8
+    Name      : Moonbane Crossbow
     Forgeable : False
     Is melee  : False
     Rarity    : 1
@@ -7238,6 +7315,7 @@ c15 = Officer
     c15_skin22 = Nemesis of Villains
     c15_skin23 = 口fficer
     c15_skin24 = Zeus, King of the Gods
+    c15_skin25 = C16 Focus
 
 c16 = Taoist
     c16_skin0 = Taoist
@@ -7284,6 +7362,7 @@ c18 = Element Envoy
     c18_skin3 = Visage of Elemental Power
     c18_skin4 = El□ment Env□y
     c18_skin5 = C19 Seal
+    c18_skin6 = Opal
 
 c19 = The Beheaded
     c19_skin0 = The Beheaded
@@ -7419,6 +7498,7 @@ c25 = Trap Master
     c25_skin11 = Biologist Bogg
     c25_skin12 = Tr□p M□st□r
     c25_skin13 = Grappling Gun
+    c25_skin14 = Moonhowl: White Tiger
 
 c26 = Costume Prince
     c26_skin0 = Costume Prince
@@ -7521,6 +7601,7 @@ c3 = Assassin
     c3_skin29 = Ass□ssi□
     c3_skin30 = Ashenborn Valerian
     c3_skin31 = Assassin Chassis
+    c3_skin32 = Bonehunter Reeffang
 
 c30 = Warliege
     c30_skin0 = Warliege
@@ -7537,6 +7618,7 @@ c30 = Warliege
     c30_skin11 = W□rli□ge
     c30_skin12 = Dolorion
     c30_skin13 = WTDD
+    c30_skin14 = War Rig
 
 c31 = Arcane Knight
     c31_skin0 = Arcane Knight
@@ -7618,6 +7700,7 @@ c36 = Gunner
     c36_skin7 = Blackout
     c36_skin8 = Jackdaw
     c36_skin9 = G□nn□r
+    c36_skin10 = Subzero Hansel
 
 c37 = Machina
     c37_skin0 = Machina
@@ -7630,6 +7713,7 @@ c37 = Machina
     c37_skin7 = M□chin□
     c37_skin8 = Cryptidist Curiosa
     c37_skin9 = Sparking Gemini
+    c37_skin10 = Snowsong Estelle
 
 c38 = Captain
     c38_skin0 = Captain
@@ -7683,6 +7767,7 @@ c4 = Alchemist
     c4_skin25 = Grainkeeper Thatch
     c4_skin26 = Al□h□mist
     c4_skin27 = Serpentine
+    c4_skin28 = Alchemy Tanker
 
 c40 = Arms Expert
     c40_skin0 = Arms Expert
@@ -7731,6 +7816,8 @@ c5 = Engineer
     c5_skin28 = H2O
     c5_skin29 = Berry Barry
     c5_skin30 = E□gin□□r
+    c5_skin31 = Glorp
+    c5_skin32 = Clean-gineer
 
 c6 = Vampire
     c6_skin0 = Vampire
@@ -7760,6 +7847,7 @@ c6 = Vampire
     c6_skin24 = V□mpir□
     c6_skin25 = Crimson Wine Glass
     c6_skin26 = R07 Nightlock
+    c6_skin27 = Vamfire Truck
 
 c7 = Paladin
     c7_skin0 = Paladin
@@ -7793,6 +7881,8 @@ c7 = Paladin
     c7_skin28 = Sacred Flail
     c7_skin29 = Apollo, God of the Sun
     c7_skin30 = QR Colt
+    c7_skin31 = D08 Bulwark
+    c7_skin32 = Armored Pal
 
 c8 = Elf
     c8_skin0 = Elf
@@ -8026,6 +8116,9 @@ c9 = Werewolf
 57
     Display name : Fish Chip King
 
+58
+    Display name : Beefy Reindeer
+
 6
     Display name : BonBon
 
@@ -8203,6 +8296,14 @@ c9 = Werewolf
 1025
     Name        : Dungeon Foodie
     Description : Defeated enemies may drop ingredients. Consuming them grants unique buffs.
+
+1026
+    Name        : Confetti Cannon
+    Description : Enemies hit by skills are marked and guaranteed to explode after {0}s or upon defeat. Explosions randomly inflict fire, ice, or poison. [Exclusive to this character]
+
+1027
+    Name        : Paladin's Glory
+    Description : Gain Glory Points when taking damage or destroying enemy bullets. Accumulating Glory Points grants bonus buffs. [Exclusive to this character]
 
 11
     Name        : Recovery Boost
@@ -9524,6 +9625,9 @@ material_skin_fragment_law
 material_soul_fragment
     Display name : Soul Fragment
 
+material_tape_aigirl_10
+    Display name : Snowsong
+
 material_tape_airbender_16
     Display name : Flux of Fury
 
@@ -9559,6 +9663,9 @@ material_tape_boss3
 
 material_tape_boss4
     Display name : Echoes of Ruins
+
+material_tape_boss_root_node
+    Display name : Neural Mirage
 
 material_tape_boss_void
     Display name : The Void Descends
@@ -9643,6 +9750,12 @@ material_tape_joker_7
 
 material_tape_level_2g
     Display name : Hail to Connectionism!
+
+material_tape_level_3d_cyber
+    Display name : Digital Distress
+
+material_tape_level_3d_reality
+    Display name : Algorithmic Murmur
 
 material_tape_level_4g
     Display name : Majestic Grandeur
